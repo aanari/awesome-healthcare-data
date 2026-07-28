@@ -519,6 +519,35 @@
     "text": "Hospital Price Transparency Machine-Readable Files Hospital-posted machine-readable price files that help revenue, contracting, consumer, and market teams analyze charges, negotiated rates, and price variation. Hospital Price Transparency Machine-Readable Files entry in the Awesome Health Data catalog, documenting access, grain, coverage, PHI posture, quality gotchas, and ETL/CDM path for ML and analytics. claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product raw-source -> validated landing zone -> normalized source tables -> OMOP/PCORnet or feature store -> model-ready cohorts Commercial claims sources are rarely nationally representative. Self-funded employer plan reporting gaps can bias APCDs. Price-transparency files are large, redundant, and schema-fragile."
   },
   {
+    "id": "loa-healthcare-price-transparency",
+    "title": "Loa U.S. Healthcare Price Transparency Dataset",
+    "category": "claims-commercial",
+    "tier": "open",
+    "phi": "none-public-provider-facility-and-price-records",
+    "reid_risk": "low; no patient-level records are published",
+    "omop": "custom-source-model",
+    "curation": "needs-review",
+    "use_cases": [
+      "hospital-price-comparison",
+      "medical-procedure-price-benchmarking",
+      "provider-and-facility-lookup",
+      "healthcare-market-research",
+      "public-data-apps-and-RAG"
+    ],
+    "vocabularies": [
+      "NPI",
+      "Medicare CCN",
+      "CPT",
+      "HCPCS",
+      "hospital MRF standard charge fields",
+      "payer and plan names",
+      "U.S. city and state geography"
+    ],
+    "business_summary": "Loa normalizes hospital machine-readable price files and CMS provider records into searchable price, hospital, and provider views for cost comparison, market research, and public-data apps.",
+    "url": "https://www.loacare.com/methodology",
+    "text": "Loa U.S. Healthcare Price Transparency Dataset Loa normalizes hospital machine-readable price files and CMS provider records into searchable price, hospital, and provider views for cost comparison, market research, and public-data apps. Public, source-labeled U.S. hospital price transparency records and CMS provider and facility profiles exposed through searchable web pages and a no-auth JSON API. Provider profile, hospital profile, or source-labeled hospital price observation, depending on the public page or API resource. CMS NPPES and hospital MRF sources -> source validation and normalization -> Loa provider, hospital, and price records -> public HTML and JSON API Hospital MRF formats, code coverage, payer labels, and update cadence vary by facility. Published prices are estimates for comparison, not guaranteed patient-specific bills or benefits. Provider practice and contact details inherit the update cadence and limitations of federal source records. Public API and page access do not imply permission to redistribute a bulk copy under an open-data license."
+  },
+  {
     "id": "ny-sparcs",
     "title": "New York SPARCS Hospital Inpatient / ED / Ambulatory Surgery Data",
     "category": "claims-commercial",

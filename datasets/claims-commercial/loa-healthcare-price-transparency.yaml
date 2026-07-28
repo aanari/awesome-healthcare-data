@@ -1,0 +1,132 @@
+id: loa-healthcare-price-transparency
+name: Loa U.S. Healthcare Price Transparency Dataset
+short_name: Loa Healthcare Price Data
+category: claims-commercial
+status: active
+description: >-
+  Public, source-labeled U.S. hospital price transparency records and CMS provider and facility
+  profiles exposed through searchable web pages and a no-auth JSON API.
+business_summary: >-
+  Loa normalizes hospital machine-readable price files and CMS provider records into searchable
+  price, hospital, and provider views for cost comparison, market research, and public-data apps.
+owner:
+  organization: Loa
+  distributor: Loa
+  url: https://www.loacare.com/
+  contact: https://www.loacare.com/api-partnership
+access:
+  tier: open
+  cost_usd: '0'
+  request_url: https://www.loacare.com/methodology
+  download_url: null
+  typical_turnaround_days: 0
+  redistribution: check-source-and-Loa-terms
+  commercial_use: check-Loa-terms
+  enclave_required: false
+  license_notes: >-
+    Public website and API access are governed by the Loa Terms of Service. Loa does not currently
+    advertise a bulk dataset download or an open-data redistribution license.
+resources:
+  official_page: https://www.loacare.com/methodology
+  download_url: null
+  api_url: https://www.loacare.com/api/v1/entities/search?q=hospital&limit=1
+  documentation_url: https://www.loacare.com/api/v1/openapi.json
+vocabularies:
+- NPI
+- Medicare CCN
+- CPT
+- HCPCS
+- hospital MRF standard charge fields
+- payer and plan names
+- U.S. city and state geography
+grain: >-
+  Provider profile, hospital profile, or source-labeled hospital price observation, depending on
+  the public page or API resource.
+unit_of_observation: provider, hospital, or hospital price record
+primary_keys:
+  patient: null
+  provider: NPI for providers; Medicare CCN where available for hospitals
+  geo: city, state, and canonical location slug
+  code: CPT or HCPCS where available
+  other:
+  - canonical entity slug
+  - source record identifier where available
+coverage:
+  population_n: >-
+    207,453 provider profiles; 4,702 hospital profiles; 116,655 current hospital price rows as of
+    2026-07-27
+  population_description: >-
+    U.S. healthcare providers sourced from CMS NPPES plus hospitals and current price rows parsed
+    from published hospital machine-readable files.
+  excludes:
+  - patient-level clinical or claims data
+  - hospitals or services without a successfully parsed current public source row
+  - guaranteed patient-specific out-of-pocket costs
+  geographic_scope: United States
+  years: current public snapshot; source effective dates vary by record
+  refresh_cadence: ongoing as CMS records and hospital machine-readable files change
+  completeness_lag_months: null
+  representativeness_notes: >-
+    Provider coverage follows federal source records. Hospital and price coverage is limited to
+    facilities and services with available, parseable, current source data and is not a complete
+    representation of every U.S. care setting, payer network, or patient-specific benefit design.
+size:
+  rows_per_year_est: null
+  storage_gb_per_year: null
+  size_notes: >-
+    The public snapshot contains 207,453 provider profiles, 4,702 hospital profiles, and 116,655
+    current hospital price rows as of 2026-07-27; Loa does not currently publish a bulk file size.
+phi:
+  classification: none-public-provider-facility-and-price-records
+  hipaa_status: public source data with no patient-level records
+  contains_dates: true
+  contains_geo:
+  - address
+  - city
+  - state
+  - ZIP code where present
+  reid_risk: low; no patient-level records are published
+  deidentification_method: Not applicable; records describe providers, facilities, and published prices.
+quality_gotchas:
+- Hospital MRF formats, code coverage, payer labels, and update cadence vary by facility.
+- Published prices are estimates for comparison, not guaranteed patient-specific bills or benefits.
+- Provider practice and contact details inherit the update cadence and limitations of federal source records.
+- Public API and page access do not imply permission to redistribute a bulk copy under an open-data license.
+common_use_cases:
+- hospital-price-comparison
+- medical-procedure-price-benchmarking
+- provider-and-facility-lookup
+- healthcare-market-research
+- public-data-apps-and-RAG
+omop_mapping:
+  status: custom-source-model
+  reference_etl: null
+  vocab_coverage_pct: null
+  notes: >-
+    No official OMOP export is published. Preserve source NPI, CCN, CPT/HCPCS, payer, price type,
+    geography, effective-date, and provenance fields before any CDM mapping.
+etl:
+  canonical_path: >-
+    CMS NPPES and hospital MRF sources -> source validation and normalization -> Loa provider,
+    hospital, and price records -> public HTML and JSON API
+  notes: >-
+    Keep gross, cash, and payer-specific prices distinct; retain source and geographic provenance;
+    confirm current values directly with the provider before patient-facing use.
+prototyping_alternative: CMS Hospital Price Transparency MRFs and NPPES public files
+linked_datasets:
+- hospital-price-transparency-mrfs
+- nppes-npi-registry
+- cms-provider-data-catalog
+example_notebooks: []
+key_papers: []
+freshness:
+  last_validated: '2026-07-27'
+  validation_method: >-
+    Verified the public methodology and OpenAPI documents, a live no-auth JSON response, canonical
+    production indexability, and current sitemap counts.
+maintainer: '@aanari'
+curation:
+  level: needs-review
+  review_notes: >-
+    Contributor-supplied entry with public coverage counts and source limitations verified against
+    the live Loa methodology, OpenAPI document, API response, and sitemap.

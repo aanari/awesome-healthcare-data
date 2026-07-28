@@ -3,9 +3,9 @@
 Generated from schema-valid YAML entries. Use this page for browsing; use the [CSV and JSON exports](https://github.com/adnanmasood/awesome-health-data/tree/main/exports) for machine-readable ingestion.
 
 <section class="stat-grid stat-grid--compact" aria-label="Catalog statistics">
-<div class="stat-card"><span class="stat-card__value">108</span><span class="stat-card__label">datasets</span></div>
+<div class="stat-card"><span class="stat-card__value">109</span><span class="stat-card__label">datasets</span></div>
 <div class="stat-card"><span class="stat-card__value">14</span><span class="stat-card__label">categories</span></div>
-<div class="stat-card"><span class="stat-card__value">69</span><span class="stat-card__label">open sources</span></div>
+<div class="stat-card"><span class="stat-card__value">70</span><span class="stat-card__label">open sources</span></div>
 <div class="stat-card"><span class="stat-card__value">17</span><span class="stat-card__label">DUA, IRB, or purchase</span></div>
 </section>
 
@@ -18,7 +18,7 @@ Generated from schema-valid YAML entries. Use this page for browsing; use the [C
 | &#x1F91D; [Medicaid](#medicaid) | 1 | Medicaid and CHIP files for access, cost, eligibility, and utilization analysis. |
 | &#x1F4CA; [CDC Surveillance & Public Health](#cdc-surveillance) | 16 | Public health surveillance, surveys, registries, and vital statistics. |
 | &#x1F3E8; [HCUP](#hcup) | 4 | Encounter-level inpatient, emergency, and ambulatory surgery research assets. |
-| &#x1F4B3; [Claims, Cost & Transparency](#claims-commercial) | 7 | Commercial claims, APCDs, price transparency, and state encounter files. |
+| &#x1F4B3; [Claims, Cost & Transparency](#claims-commercial) | 8 | Commercial claims, APCDs, price transparency, and state encounter files. |
 | &#x1F9D1;&#x200D;&#x2695;&#xFE0F; [Provider Data](#provider) | 6 | Provider directories, taxonomy files, quality measures, and relationship data. |
 | &#x1F3D8;&#xFE0F; [SDOH & Environment](#sdoh) | 13 | Social, economic, environmental, housing, workforce, and place-based context. |
 | &#x1F5FA;&#xFE0F; [Census & Demographic](#census) | 5 | Population, insurance, poverty, commuting, and denominator datasets. |
@@ -32,7 +32,7 @@ Generated from schema-valid YAML entries. Use this page for browsing; use the [C
 
 | Tier | Count | Meaning |
 |---|---:|---|
-| `open` Open | 69 | Public download, API, or aggregate portal. |
+| `open` Open | 70 | Public download, API, or aggregate portal. |
 | `registration` Registration | 13 | Free account, click-through terms, training, or attestation. |
 | `dua` DUA | 8 | Data use agreement or project approval. |
 | `irb` IRB | 2 | IRB, DAC, or human-subjects governed access. |
@@ -136,7 +136,7 @@ Encounter-level inpatient, emergency, and ambulatory surgery research assets.
 
 <a id="claims-commercial"></a>
 
-### &#x1F4B3; Claims, Cost & Transparency <small>7 datasets</small>
+### &#x1F4B3; Claims, Cost & Transparency <small>8 datasets</small>
 
 Commercial claims, APCDs, price transparency, and state encounter files.
 
@@ -145,6 +145,7 @@ Commercial claims, APCDs, price transparency, and state encounter files.
 | [CA HCAI](https://hcai.ca.gov/data/data-resources/)<br><sub>[yaml](https://github.com/adnanmasood/awesome-health-data/blob/main/datasets/claims-commercial/ca-hcai.yaml)</sub> | `mixed` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |
 | [HCCI](https://healthcostinstitute.org/data)<br><sub>[yaml](https://github.com/adnanmasood/awesome-health-data/blob/main/datasets/claims-commercial/hcci-commercial-claims.yaml)</sub> | `dua` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |
 | [Hospital Price Transparency](https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency)<br><sub>[yaml](https://github.com/adnanmasood/awesome-health-data/blob/main/datasets/claims-commercial/hospital-price-transparency-mrfs.yaml)</sub> | `open` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |
+| [Loa Healthcare Price Data](https://www.loacare.com/methodology)<br><sub>[yaml](https://github.com/adnanmasood/awesome-health-data/blob/main/datasets/claims-commercial/loa-healthcare-price-transparency.yaml)</sub> | `open` | none-public-provider-facility-and-price-records | Provider profile, hospital profile, or source-labeled hospital price observation, depending on the public page or API resource. | custom-source-model | needs-review | 2026-07-27 |
 | [NY SPARCS](https://www.health.ny.gov/statistics/sparcs/access/)<br><sub>[yaml](https://github.com/adnanmasood/awesome-health-data/blob/main/datasets/claims-commercial/ny-sparcs.yaml)</sub> | `mixed` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |
 | [State APCDs](https://www.apcdcouncil.org/)<br><sub>[yaml](https://github.com/adnanmasood/awesome-health-data/blob/main/datasets/claims-commercial/state-apcds.yaml)</sub> | `mixed` | mixed-public-aggregate-to-restricted-microdata | member, enrollment month, claim, claim-line, provider, or aggregate depending state and access tier | custom-state-claims-etl | reference | 2026-05-17 |
 | [TX THCIC](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection)<br><sub>[yaml](https://github.com/adnanmasood/awesome-health-data/blob/main/datasets/claims-commercial/tx-thcic.yaml)</sub> | `mixed` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |

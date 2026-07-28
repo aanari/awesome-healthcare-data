@@ -5,9 +5,9 @@
 <p align="center"><strong>A machine-readable healthcare dataset catalog for ML, analytics, public health, policy, and life sciences teams.</strong></p>
 
 <p align="center">
-  <img alt="Datasets" src="https://img.shields.io/badge/datasets-108-0b7285.svg?style=for-the-badge">
+  <img alt="Datasets" src="https://img.shields.io/badge/datasets-109-0b7285.svg?style=for-the-badge">
   <img alt="Categories" src="https://img.shields.io/badge/categories-14-1864ab.svg?style=for-the-badge">
-  <img alt="Open sources" src="https://img.shields.io/badge/open-69-2f9e44.svg?style=for-the-badge">
+  <img alt="Open sources" src="https://img.shields.io/badge/open-70-2f9e44.svg?style=for-the-badge">
   <img alt="Generated from YAML" src="https://img.shields.io/badge/source-YAML-495057.svg?style=for-the-badge">
   <img alt="Awesome" src="https://img.shields.io/badge/awesome-health%20data-6741d9.svg?style=for-the-badge">
 </p>
@@ -18,9 +18,9 @@
 
 <table>
 <tr>
-<td align="center"><strong>108</strong><br><sub>datasets</sub></td>
+<td align="center"><strong>109</strong><br><sub>datasets</sub></td>
 <td align="center"><strong>14</strong><br><sub>categories</sub></td>
-<td align="center"><strong>69</strong><br><sub>open sources</sub></td>
+<td align="center"><strong>70</strong><br><sub>open sources</sub></td>
 <td align="center"><strong>17</strong><br><sub>DUA, IRB, or purchase</sub></td>
 <td align="center"><strong>20</strong><br><sub>reference entries</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 | &#x1F91D; [Medicaid](#medicaid) | 1 | Medicaid and CHIP files for access, cost, eligibility, and utilization analysis. |
 | &#x1F4CA; [CDC Surveillance & Public Health](#cdc-surveillance) | 16 | Public health surveillance, surveys, registries, and vital statistics. |
 | &#x1F3E8; [HCUP](#hcup) | 4 | Encounter-level inpatient, emergency, and ambulatory surgery research assets. |
-| &#x1F4B3; [Claims, Cost & Transparency](#claims-commercial) | 7 | Commercial claims, APCDs, price transparency, and state encounter files. |
+| &#x1F4B3; [Claims, Cost & Transparency](#claims-commercial) | 8 | Commercial claims, APCDs, price transparency, and state encounter files. |
 | &#x1F9D1;&#x200D;&#x2695;&#xFE0F; [Provider Data](#provider) | 6 | Provider directories, taxonomy files, quality measures, and relationship data. |
 | &#x1F3D8;&#xFE0F; [SDOH & Environment](#sdoh) | 13 | Social, economic, environmental, housing, workforce, and place-based context. |
 | &#x1F5FA;&#xFE0F; [Census & Demographic](#census) | 5 | Population, insurance, poverty, commuting, and denominator datasets. |
@@ -60,7 +60,7 @@
 
 | Tier | Count | Meaning |
 |---|---:|---|
-| `open` Open | 69 | Public download, API, or aggregate portal. |
+| `open` Open | 70 | Public download, API, or aggregate portal. |
 | `registration` Registration | 13 | Free account, click-through terms, training, or attestation. |
 | `dua` DUA | 8 | Data use agreement or project approval. |
 | `irb` IRB | 2 | IRB, DAC, or human-subjects governed access. |
@@ -160,13 +160,14 @@ Encounter-level inpatient, emergency, and ambulatory surgery research assets.
 </details>
 
 <details>
-<summary><strong>&#x1F4B3; Claims, Cost & Transparency</strong> <sub>7 datasets</sub></summary>
+<summary><strong>&#x1F4B3; Claims, Cost & Transparency</strong> <sub>8 datasets</sub></summary>
 
 Commercial claims, APCDs, price transparency, and state encounter files.
 
 - **[CA HCAI](https://hcai.ca.gov/data/data-resources/)**: California healthcare facility, encounter, finance, workforce, and related data that helps teams study state-specific utilization, access, outcomes, capacity, and costs.
 - **[HCCI](https://healthcostinstitute.org/data)**: Commercial claims data and benchmarks that help employers, payers, researchers, and policy teams understand spending, prices, utilization, and privately insured populations.
 - **[Hospital Price Transparency](https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency)**: Hospital-posted machine-readable price files that help revenue, contracting, consumer, and market teams analyze charges, negotiated rates, and price variation.
+- **[Loa Healthcare Price Data](https://www.loacare.com/methodology)**: Loa normalizes hospital machine-readable price files and CMS provider records into searchable price, hospital, and provider views for cost comparison, market research, and public-data apps.
 - **[NY SPARCS](https://www.health.ny.gov/statistics/sparcs/access/)**: New York hospital, emergency department, and ambulatory surgery data that helps teams study state utilization, quality, charges, and local market dynamics.
 - **[State APCDs](https://www.apcdcouncil.org/)**: State all-payer claims databases that help teams understand regional spending, utilization, payer mix, and access across commercial and public coverage where available.
 - **[TX THCIC](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection)**: Texas public use healthcare encounter files that help teams analyze hospital and outpatient utilization, charges, outcomes, and regional patterns across the state.
@@ -302,7 +303,7 @@ Global and country-comparable health indicators, burden, and system measures.
 
 ## Dataset Index
 
-Total entries: **108**.
+Total entries: **109**.
 
 <a id="terminologies"></a>
 
@@ -405,13 +406,14 @@ Total entries: **108**.
 <a id="claims-commercial"></a>
 
 <details>
-<summary><strong>&#x1F4B3; Claims, Cost & Transparency</strong> <sub>7 datasets</sub></summary>
+<summary><strong>&#x1F4B3; Claims, Cost & Transparency</strong> <sub>8 datasets</sub></summary>
 
 | Dataset | Tier | PHI posture | Grain | OMOP/CDM status | Curation | Last validated |
 |---|---:|---|---|---|---|---|
 | [CA HCAI](https://hcai.ca.gov/data/data-resources/)<br><sub>[yaml](datasets/claims-commercial/ca-hcai.yaml)</sub> | `mixed` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |
 | [HCCI](https://healthcostinstitute.org/data)<br><sub>[yaml](datasets/claims-commercial/hcci-commercial-claims.yaml)</sub> | `dua` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |
 | [Hospital Price Transparency](https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency)<br><sub>[yaml](datasets/claims-commercial/hospital-price-transparency-mrfs.yaml)</sub> | `open` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |
+| [Loa Healthcare Price Data](https://www.loacare.com/methodology)<br><sub>[yaml](datasets/claims-commercial/loa-healthcare-price-transparency.yaml)</sub> | `open` | none-public-provider-facility-and-price-records | Provider profile, hospital profile, or source-labeled hospital price observation, depending on the public page or API resource. | custom-source-model | needs-review | 2026-07-27 |
 | [NY SPARCS](https://www.health.ny.gov/statistics/sparcs/access/)<br><sub>[yaml](datasets/claims-commercial/ny-sparcs.yaml)</sub> | `mixed` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |
 | [State APCDs](https://www.apcdcouncil.org/)<br><sub>[yaml](datasets/claims-commercial/state-apcds.yaml)</sub> | `mixed` | mixed-public-aggregate-to-restricted-microdata | member, enrollment month, claim, claim-line, provider, or aggregate depending state and access tier | custom-state-claims-etl | reference | 2026-05-17 |
 | [TX THCIC](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection)<br><sub>[yaml](datasets/claims-commercial/tx-thcic.yaml)</sub> | `mixed` | none-to-restricted | claim-line, negotiated-rate, encounter, plan, provider, or aggregate depending product | custom-claims-etl | seed | 2026-05-17 |

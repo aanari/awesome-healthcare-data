@@ -13,9 +13,9 @@
 </section>
 
 <section class="stat-grid" aria-label="Catalog statistics">
-<div class="stat-card"><span class="stat-card__value">108</span><span class="stat-card__label">datasets</span></div>
+<div class="stat-card"><span class="stat-card__value">109</span><span class="stat-card__label">datasets</span></div>
 <div class="stat-card"><span class="stat-card__value">14</span><span class="stat-card__label">categories</span></div>
-<div class="stat-card"><span class="stat-card__value">69</span><span class="stat-card__label">open sources</span></div>
+<div class="stat-card"><span class="stat-card__value">70</span><span class="stat-card__label">open sources</span></div>
 <div class="stat-card"><span class="stat-card__value">17</span><span class="stat-card__label">DUA, IRB, or purchase</span></div>
 <div class="stat-card"><span class="stat-card__value">20</span><span class="stat-card__label">reference entries</span></div>
 </section>
@@ -62,7 +62,7 @@
     <span class="category-card__icon">&#x1F4B3;</span>
     <span>
       <strong>Claims, Cost & Transparency</strong>
-      <small>7 datasets - Commercial claims, APCDs, price transparency, and state encounter files.</small>
+      <small>8 datasets - Commercial claims, APCDs, price transparency, and state encounter files.</small>
     </span>
   </a>
   <a class="category-card" href="datasets.md#provider">
@@ -137,7 +137,7 @@
 <section class="tier-grid">
   <div class="tier-card tier-card--open">
     <strong>Open</strong>
-    <span>69 datasets</span>
+    <span>70 datasets</span>
     <small>Public download, API, or aggregate portal.</small>
   </div>
   <div class="tier-card tier-card--registration">
