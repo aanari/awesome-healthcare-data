@@ -463,16 +463,16 @@
     "business_summary": "Loa normalizes hospital machine-readable price files and CMS provider records into searchable price, hospital, and provider views for cost comparison, market research, and public-data apps.",
     "tier": "open",
     "official_page": "https://www.loacare.com/methodology",
-    "download_url": null,
-    "grain": "Provider profile, hospital profile, or source-labeled hospital price observation, depending on the public page or API resource.",
-    "unit_of_observation": "provider, hospital, or hospital price record",
+    "download_url": "https://www.loacare.com/datasets/loa-us-healthcare-price-benchmarks.csv",
+    "grain": "Provider profile, hospital profile, source-labeled hospital price observation, or aggregate procedure-city benchmark, depending on the resource.",
+    "unit_of_observation": "provider, hospital, hospital price record, or procedure-city benchmark",
     "phi_classification": "none-public-provider-facility-and-price-records",
     "reid_risk": "low; no patient-level records are published",
     "omop_status": "custom-source-model",
     "curation_level": "needs-review",
     "use_cases": "hospital-price-comparison;medical-procedure-price-benchmarking;provider-and-facility-lookup;healthcare-market-research;public-data-apps-and-RAG",
     "vocabularies": "NPI;Medicare CCN;CPT;HCPCS;hospital MRF standard charge fields;payer and plan names;U.S. city and state geography",
-    "last_validated": "2026-07-27"
+    "last_validated": "2026-07-29"
   },
   {
     "id": "ny-sparcs",

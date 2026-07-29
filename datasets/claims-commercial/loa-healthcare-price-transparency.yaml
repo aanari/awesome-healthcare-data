@@ -5,7 +5,8 @@ category: claims-commercial
 status: active
 description: >-
   Public, source-labeled U.S. hospital price transparency records and CMS provider and facility
-  profiles exposed through searchable web pages and a no-auth JSON API.
+  profiles exposed through searchable web pages, a no-auth JSON API, and a downloadable aggregate
+  procedure-city benchmark CSV.
 business_summary: >-
   Loa normalizes hospital machine-readable price files and CMS provider records into searchable
   price, hospital, and provider views for cost comparison, market research, and public-data apps.
@@ -18,17 +19,17 @@ access:
   tier: open
   cost_usd: '0'
   request_url: https://www.loacare.com/methodology
-  download_url: null
+  download_url: https://www.loacare.com/datasets/loa-us-healthcare-price-benchmarks.csv
   typical_turnaround_days: 0
   redistribution: check-source-and-Loa-terms
   commercial_use: check-Loa-terms
   enclave_required: false
   license_notes: >-
-    Public website and API access are governed by the Loa Terms of Service. Loa does not currently
-    advertise a bulk dataset download or an open-data redistribution license.
+    The public website, API, and aggregate CSV are governed by the Loa Terms of Service. The CSV is
+    free to download, but Loa does not advertise an open-data redistribution license.
 resources:
   official_page: https://www.loacare.com/methodology
-  download_url: null
+  download_url: https://www.loacare.com/datasets/loa-us-healthcare-price-benchmarks.csv
   api_url: https://www.loacare.com/api/v1/entities/search?q=hospital&limit=1
   documentation_url: https://www.loacare.com/api/v1/openapi.json
 vocabularies:
@@ -40,9 +41,9 @@ vocabularies:
 - payer and plan names
 - U.S. city and state geography
 grain: >-
-  Provider profile, hospital profile, or source-labeled hospital price observation, depending on
-  the public page or API resource.
-unit_of_observation: provider, hospital, or hospital price record
+  Provider profile, hospital profile, source-labeled hospital price observation, or aggregate
+  procedure-city benchmark, depending on the resource.
+unit_of_observation: provider, hospital, hospital price record, or procedure-city benchmark
 primary_keys:
   patient: null
   provider: NPI for providers; Medicare CCN where available for hospitals
@@ -75,7 +76,8 @@ size:
   storage_gb_per_year: null
   size_notes: >-
     The public snapshot contains 207,453 provider profiles, 4,702 hospital profiles, and 116,655
-    current hospital price rows as of 2026-07-27; Loa does not currently publish a bulk file size.
+    current hospital price rows as of 2026-07-27. The 2026-07-29 aggregate CSV contains 964
+    procedure-city benchmark rows across 30 procedures, 77 locations, and 38 states.
 phi:
   classification: none-public-provider-facility-and-price-records
   hipaa_status: public source data with no patient-level records
@@ -91,7 +93,7 @@ quality_gotchas:
 - Hospital MRF formats, code coverage, payer labels, and update cadence vary by facility.
 - Published prices are estimates for comparison, not guaranteed patient-specific bills or benefits.
 - Provider practice and contact details inherit the update cadence and limitations of federal source records.
-- Public API and page access do not imply permission to redistribute a bulk copy under an open-data license.
+- Public CSV, API, and page access do not imply an open-data redistribution license.
 common_use_cases:
 - hospital-price-comparison
 - medical-procedure-price-benchmarking
@@ -120,13 +122,13 @@ linked_datasets:
 example_notebooks: []
 key_papers: []
 freshness:
-  last_validated: '2026-07-27'
+  last_validated: '2026-07-29'
   validation_method: >-
-    Verified the public methodology and OpenAPI documents, a live no-auth JSON response, canonical
-    production indexability, and current sitemap counts.
+    Verified the public methodology and OpenAPI documents, the downloadable 964-row CSV, a live
+    no-auth JSON response, canonical production indexability, and current sitemap counts.
 maintainer: '@aanari'
 curation:
   level: needs-review
   review_notes: >-
     Contributor-supplied entry with public coverage counts and source limitations verified against
-    the live Loa methodology, OpenAPI document, API response, and sitemap.
+    the live Loa methodology, aggregate CSV, OpenAPI document, API response, and sitemap.
